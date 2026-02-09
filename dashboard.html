@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h2>Secure Client Dashboard</h2>
+<nav>
+<a href="#">Dashboard</a>
+<a href="contact.html">Υποστήριξη WhatsApp</a>
+<a href="index.html">Αποσύνδεση</a>
+</nav>
+</header>
+
+<div class="container">
+
+<div class="grid">
+
+<div class="card">
+<h3>Λογαριασμός: Salma Eleni</h3>
+<p class="account-name">Main Account</p>
+
+<p>Διαθέσιμο Υπόλοιπο</p>
+<div class="balance">€15,000</div>
+
+<p>Συνολικές Επενδύσεις</p>
+<div class="balance" style="font-size:32px;">€42,500</div>
+
+<button class="withdraw" onclick="withdrawNotice()">Ανάληψη Χρημάτων</button>
+<button class="deposit" onclick="alert('Deposit Function (Demo)')">Κατάθεση</button>
+
+<h3 style="margin-top:30px;">Ιστορικό Συναλλαγών</h3>
+<table>
+<tr><th>Ημερομηνία</th><th>Συναλλαγή</th><th>Ποσό</th></tr>
+<tr><td>05/02/2026</td><td>Κατάθεση</td><td>€5,000</td></tr>
+<tr><td>02/02/2026</td><td>Ανάληψη</td><td>€1,500</td></tr>
+<tr><td>28/01/2026</td><td>Αγορά Μετοχών</td><td>€2,000</td></tr>
+<tr><td>25/01/2026</td><td>Αγορά ETF</td><td>€3,000</td></tr>
+</table>
+
+</div>
+
+<div class="card">
+<h3>Συνδεδεμένη Τράπεζα</h3>
+<div class="bank">
+Τράπεζα: Revolut<br>
+IBAN: LT55 **** **** **** 7017
+</div>
+
+<p style="margin-top:15px;">Υποστήριξη λογαριασμού:</p>
+<a href="https://wa.me/36305312428" target="_blank" style="color:#22c55e; text-decoration:none; font-weight:bold;">Επικοινωνία μέσω WhatsApp</a>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+Secure Banking & Investment Dashboard © 2026
+</footer>
+
+<script>
+function withdrawNotice(){
+  alert("Η ανάληψη δεν είναι διαθέσιμη. Ο λογαριασμός χρειάζεται αναβάθμιση. Παρακαλώ επικοινωνήστε με τη διαχείριση μέσω WhatsApp.");
+  window.location.href="https://wa.me/36305312428";
+}
+</script>
+
+</body>
+</html>
