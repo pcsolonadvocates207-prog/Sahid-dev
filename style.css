@@ -1,0 +1,128 @@
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family: "Arial", sans-serif;
+  background: linear-gradient(135deg,#0f172a,#1e293b);
+  color:white;
+}
+
+header{
+  background:#020617;
+  padding:18px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid #1f2937;
+}
+
+header h2{
+  margin:0;
+  font-size:22px;
+}
+
+nav a{
+  color:#cbd5f5;
+  margin-left:20px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+nav a:hover{
+  color:white;
+}
+
+.container{
+  max-width:1100px;
+  margin:50px auto;
+  padding:20px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:2fr 1fr;
+  gap:20px;
+}
+
+.card{
+  background: rgba(30,41,59,0.85);
+  padding:30px;
+  border-radius:14px;
+  box-shadow:0 15px 40px rgba(0,0,0,0.5);
+}
+
+.balance{
+  font-size:44px;
+  margin:15px 0;
+  font-weight:bold;
+}
+
+.account-name{
+  font-size:20px;
+  opacity:0.9;
+}
+
+button{
+  padding:14px 28px;
+  border:none;
+  border-radius:10px;
+  font-size:16px;
+  cursor:pointer;
+  margin-top:10px;
+}
+
+.withdraw{
+  background:#22c55e;
+  color:white;
+}
+
+.withdraw:hover{
+  background:#16a34a;
+}
+
+.deposit{
+  background:#2563eb;
+  color:white;
+}
+
+.deposit:hover{
+  background:#1d4ed8;
+}
+
+.bank{
+  background:#020617;
+  padding:18px;
+  border-radius:10px;
+  margin-top:15px;
+  line-height:1.6;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:15px;
+}
+
+table th, table td{
+  padding:10px;
+  text-align:left;
+  border-bottom:1px solid #1f2937;
+}
+
+table th{
+  color:#22c55e;
+}
+
+footer{
+  text-align:center;
+  padding:30px;
+  opacity:0.6;
+}
+
+@media(max-width:900px){
+  .grid{
+    grid-template-columns:1fr;
+  }
+}
